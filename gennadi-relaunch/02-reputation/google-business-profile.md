@@ -68,7 +68,7 @@
 6. **Is parking available?** Yes, free parking on site. [ΕΠΙΒΕΒΑΙΩΣΗ]
 7. **How do I get there from the airport?** Rhodes airport is about 60–80 minutes by car. We can arrange a transfer on request. [ΕΠΙΒΕΒΑΙΩΣΗ ΥΠΗΡΕΣΙΑΣ]
 8. **What are check-in and check-out times?** Check-in from [15:00], check-out by [11:00].
-9. **Is this the same hotel as Ampelia Beach Hotel / Ampelia Seaside Resort?** The property operated under different names in the past. It is now under new management and reopens in 2027 with a new concept.
+9. **Is this the same hotel as Zenith Sea Side / Ampelia Seaside Resort?** The property operated under different names in the past. It is now under new management and reopens in 2027 with a new concept.
 10. **How can I contact the hotel?** Email [EMAIL] or call [ΤΗΛΕΦΩΝΟ].
 
 ## 7. Λίστα φωτογραφιών και σειρά ανεβάσματος

@@ -7,8 +7,8 @@
 
 ## ⚠️ Τρία ευρήματα πριν ξεκινήσετε
 
-1. **Το «Zenith Sea Side» μάλλον ΔΕΝ είναι το δικό σας ξενοδοχείο.** Η Itaka και το Expedia (h27260926) το περιγράφουν με 65–66 δωμάτια, 400 μ. από το κέντρο του Γενναδίου, με 8/10 και 4,9/6. Το δικό σας έχει 103–105 δωμάτια και είναι το «ex Ampelia». **Μην ζητήσετε κλείσιμο ή συγχώνευση των καταχωρίσεων Zenith** πριν επιβεβαιωθεί η ταυτότητά του. Εξαίρεση είναι το Trip.com 21888182, που έχει τίτλο Zenith αλλά slug `gennadi-seaside-resort`. Εκεί υπάρχει πιθανό λάθος αντιστοίχισης και πρέπει να ελεγχθεί.
-2. **Η ιστορία των ονομάτων είναι:** Ampelia Beach Hotel → Ampelia Seaside Resort by Estia → Gennadi Seaside Resort. Το Travelplanet.pl το γράφει ρητά «Gennadi SeaSide Resort (ex. Ampelia SeaSide Resort)».
+1. **Το «Zenith Sea Side» ΕΙΝΑΙ το δικό σας ξενοδοχείο** (επιβεβαίωση ιδιοκτησίας, 28/11/2026· υπάρχει και το domain zenithseasidehotel.gr). Οι καταχωρίσεις Zenith (Itaka/r.pl 4,9/6 από 48, Expedia h27260926 ~8/10) δείχνουν 65–66 δωμάτια, πιθανότατα πριν την επέκταση. **Ευκαιρία:** έχουν πολύ καλύτερες βαθμολογίες από τις τωρινές. Ζητήστε από Expedia και Trip.com να συγχωνευθούν με την τρέχουσα καταχώριση ή να ενημερωθούν με το νέο όνομα, ώστε να μη χαθεί το καλό ιστορικό. Στους Πολωνούς tour operators (Itaka, Rainbow) ζητήστε ενημέρωση ονόματος και concept, όχι διαγραφή.
+2. **Η ιστορία των ονομάτων είναι:** Zenith Sea Side Hotel → Ampelia Beach Hotel → Ampelia Seaside Resort by Estia → Gennadi Seaside Resort (η ακριβής σειρά Zenith/Ampelia να επιβεβαιωθεί). Το Travelplanet.pl το γράφει ρητά «Gennadi SeaSide Resort (ex. Ampelia SeaSide Resort)».
 3. **Δεν βρέθηκε σελίδα σε Booking.com, Agoda και HolidayCheck**, ούτε επίσημο website ή social media. Ελέγξτε τα extranet.
 
 ---
@@ -93,7 +93,7 @@
 
 ## Trip.com (P2)
 
-IDs 17503687 και 22954657 με το ίδιο όνομα, και 21888182 με τίτλο Zenith και πιθανό λάθος αντιστοίχισης.
+IDs 17503687 και 22954657 με το ίδιο όνομα, και 21888182 με τίτλο Zenith (παλιό όνομα του ίδιου ξενοδοχείου): συγχώνευση στο κύριο ID.
 1. Μπείτε στο Trip.com partner portal (ebooking.trip.com, **να επιβεβαιωθεί**), διεκδικήστε τη σελίδα και ζητήστε συγχώνευση των διπλών IDs.
 2. Απαντήστε στην κριτική του πελάτη που βρήκε το ξενοδοχείο κλειστό με προπληρωμένη διαμονή. Εξηγήστε τη νέα διαχείριση και ότι δεν υπήρχε δική σας κράτηση.
 
@@ -128,4 +128,4 @@ Kayak, Momondo, Skyscanner, Laterooms, lastminute, Jetstar, Wanderlog και Ode
 1. **Ημέρα 1:** έγγραφα και εταιρικό email. Claim σε Google, TripAdvisor και Expedia.
 2. **Ημέρα 2:** εικόνα Google (ημερομηνία, φωτογραφίες, περιγραφή). Απαντήσεις σε κριτικές Google και TripAdvisor.
 3. **Ημέρα 3:** αιτήματα στα Partner Support Expedia και Booking (ιδιοκτησία, διπλότυπα, κριτικές). Δέσμευση ονόματος στα social.
-4. **Ημέρα 4–7:** Trip.com, Agoda, HolidayCheck, Discover Greece. Επιστολές στους tour operators. Επιβεβαίωση ταυτότητας Zenith.
+4. **Ημέρα 4–7:** Trip.com, Agoda, HolidayCheck, Discover Greece. Επιστολές στους tour operators. Συγχώνευση/μετονομασία καταχωρίσεων Zenith.

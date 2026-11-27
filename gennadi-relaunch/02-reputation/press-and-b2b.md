@@ -56,7 +56,7 @@ Photos and renders: [LINK ΣΕ PRESS KIT]
 
 Dear [ΟΝΟΜΑ ΠΑΡΑΛΗΠΤΗ],
 
-I am writing as the new [General Manager / owner representative] of the hotel in Gennadi, Rhodes, previously operated as Gennadi Seaside Resort (also listed as Ampelia Beach Hotel and Ampelia Seaside Resort by Estia).
+I am writing as the new [General Manager / owner representative] of the hotel in Gennadi, Rhodes, previously operated as Gennadi Seaside Resort (formerly Zenith Sea Side Hotel, also listed as Ampelia Seaside Resort by Estia).
 
 First, I want to address the past directly. The hotel closed at short notice, and guests and travel partners were not properly informed. That should not have happened, and we understand it damaged trust with your customers and your team. The property is now under new management, and we have put the guarantees below in place so that it cannot happen again.
 
