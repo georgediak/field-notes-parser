@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://[DOMAIN]/</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/"/><xhtml:link rel="alternate" hreflang="el" href="https://[DOMAIN]/el.html"/><xhtml:link rel="alternate" hreflang="de" href="https://[DOMAIN]/de.html"/></url>
-  <url><loc>https://[DOMAIN]/el.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/"/><xhtml:link rel="alternate" hreflang="el" href="https://[DOMAIN]/el.html"/><xhtml:link rel="alternate" hreflang="de" href="https://[DOMAIN]/de.html"/></url>
-  <url><loc>https://[DOMAIN]/de.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://[DOMAIN]/"/><xhtml:link rel="alternate" hreflang="el" href="https://[DOMAIN]/el.html"/><xhtml:link rel="alternate" hreflang="de" href="https://[DOMAIN]/de.html"/></url>
+  <url><loc>https://gennadiseasideresort.gr/</loc><xhtml:link rel="alternate" hreflang="en" href="https://gennadiseasideresort.gr/"/><xhtml:link rel="alternate" hreflang="el" href="https://gennadiseasideresort.gr/el.html"/><xhtml:link rel="alternate" hreflang="de" href="https://gennadiseasideresort.gr/de.html"/></url>
+  <url><loc>https://gennadiseasideresort.gr/el.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://gennadiseasideresort.gr/"/><xhtml:link rel="alternate" hreflang="el" href="https://gennadiseasideresort.gr/el.html"/><xhtml:link rel="alternate" hreflang="de" href="https://gennadiseasideresort.gr/de.html"/></url>
+  <url><loc>https://gennadiseasideresort.gr/de.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://gennadiseasideresort.gr/"/><xhtml:link rel="alternate" hreflang="el" href="https://gennadiseasideresort.gr/el.html"/><xhtml:link rel="alternate" hreflang="de" href="https://gennadiseasideresort.gr/de.html"/></url>
 </urlset>

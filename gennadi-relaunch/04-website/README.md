@@ -34,7 +34,7 @@
 | `[EMAIL]` | Email κρατήσεων |
 | `[PHONE]` | Τηλέφωνο με +30 |
 | `[ΜΗΤΕ_NUMBER]` | Αριθμός ΜΗΤΕ (υποχρεωτικός) |
-| `[DOMAIN]` | Το domain χωρίς `https://` (π.χ. `gennadiseaside.com`) |
+| `gennadiseasideresort.gr` | Το domain χωρίς `https://` (π.χ. `gennadiseaside.com`) |
 | `[STREET]`, `[LAT]`, `[LNG]` | Διεύθυνση και συντεταγμένες από τη Google |
 | `[PRICE_RANGE e.g. €€]` | π.χ. `€€` |
 | `[PRIVACY_URL]` | Σελίδα πολιτικής απορρήτου και cookies |
