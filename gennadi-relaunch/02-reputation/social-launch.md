@@ -1,6 +1,13 @@
 # Social launch: Instagram και Facebook
 
-Handle: `@[HANDLE]` (ελέγξτε διαθεσιμότητα, ιδανικά ίδιο σε IG, FB, TikTok). Link in bio → `[WEBSITE]`.
+Handle: `@gennadiseasideresort` (υπάρχει ήδη: Business, 61 posts, 233 followers, τελευταίο post 21/7/2025· έλεγχος 27/11/2026). Link in bio → `[WEBSITE]` (σήμερα κενό).
+
+**Έλεγχος 27/11/2026, εκκρεμότητες:**
+- 52 posts του 2023 γράφουν «Ampelia» ή @ampeliaresort_gennadi. Αρχειοθέτηση όταν ανέβουν τα πρώτα 6 νέα posts.
+- Τα posts 13, 38, 39 και 40 δείχνουν παιδιά ή «family», οπότε αρχειοθετούνται αμέσως.
+- Δημόσιο email: ampeliaseasideresort2023@gmail.com. Θα αντικατασταθεί από το frontdesk. Τηλέφωνο: +30 2244043038. Τα κουμπιά επικοινωνίας ανοίγουν μόνο αν απαντιέται το τηλέφωνο.
+- Αναπάντητα DMs: Hanni bicaj (DE, ρωτά για τα έργα) και mathilde3548 (FR, παράπονο ότι δεν απαντά κανείς).
+- Μια απάντηση του 2024 αναφέρει ότι δεν υπάρχουν ξαπλώστρες στην παραλία. Πριν προβάλουμε την παραλία, να επιβεβαιωθεί τι θα υπάρχει το 2027.
 Πριν από την ανακοίνωση: ανεβάστε τα posts 1–9, ώστε το grid να είναι γεμάτο όταν έρθει ο πρώτος επισκέπτης.
 
 ## Bio
@@ -8,6 +15,8 @@ Handle: `@[HANDLE]` (ελέγξτε διαθεσιμότητα, ιδανικά �
 **Instagram (EN, ≤150 χαρακτήρες)**
 > Adults-only bed & breakfast by the sea · Gennadi, Rhodes 🇬🇷
 > Reopening 15 May 2027 · Early booking open ↓
+
+*Μέχρι να υπάρχει link κρατήσεων, η 2η γραμμή είναι:* `Reopening 15 May 2027 · Under new management · DM us`
 
 **Facebook: σύντομη περιγραφή**
 > Adults-only bed & breakfast (16+) by the sea in Gennadi, south Rhodes. Under new management, reopening 15 May 2027. Book direct at [WEBSITE].
