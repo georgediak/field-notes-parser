@@ -1,0 +1,246 @@
+<title>Gennadi Relaunch 2027</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Literata:opsz,wght@7..72,500;7..72,700&display=swap">
+<style>
+/* Layout: one reading column, audit first (scorecard → findings), then the 4-week plan as a timeline, then KPIs, budget, sources. */
+:root{
+  --bg:#f4f7f7; --surface:#ffffff; --ink:#132a2f; --muted:#56696d; --line:#d6e0e1;
+  --sea:#0d6c78; --sea-soft:#e1eff1; --sun:#c27a1c; --sun-soft:#f8ecd9;
+  --bad:#b13e2c; --bad-soft:#f7e3df; --ok:#2c7a4b; --ok-soft:#e0f1e6;
+  --display:"Literata", Georgia, "Times New Roman", serif;
+  --body:"Commissioner", "Segoe UI", Roboto, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1a1c; --surface:#16262a; --ink:#e4eeef; --muted:#9db0b3; --line:#2a3f43;
+  --sea:#5fc0cc; --sea-soft:#173a3f; --sun:#e8a64c; --sun-soft:#3a2c17;
+  --bad:#ef8a77; --bad-soft:#3d221d; --ok:#74c896; --ok-soft:#183427; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1a1c; --surface:#16262a; --ink:#e4eeef; --muted:#9db0b3; --line:#2a3f43;
+  --sea:#5fc0cc; --sea-soft:#173a3f; --sun:#e8a64c; --sun-soft:#3a2c17;
+  --bad:#ef8a77; --bad-soft:#3d221d; --ok:#74c896; --ok-soft:#183427; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+.wrap{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:clamp(2rem,5vw,2.9rem)} h2{font-size:1.7rem} h3{font-size:1.15rem}
+p{margin:0;max-width:68ch} a{color:var(--sea)} a:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+.eyebrow{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sea);font-weight:600}
+section{display:flex;flex-direction:column;gap:20px}
+header.hero{padding-top:48px;display:flex;flex-direction:column;gap:16px;border-bottom:1px solid var(--line);padding-bottom:32px}
+.lede{font-size:1.15rem;color:var(--muted)}
+.verdict{background:var(--sea-soft);border-radius:10px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.verdict strong{color:var(--ink)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.pill{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.pill.bad{background:var(--bad-soft);color:var(--bad)} .pill.warn{background:var(--sun-soft);color:var(--sun)} .pill.ok{background:var(--ok-soft);color:var(--ok)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.col{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.col h3{font-size:1rem;font-family:var(--body);font-weight:700}
+.col.bad h3{color:var(--bad)} .col.ok h3{color:var(--ok)}
+ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px} li{max-width:66ch}
+.quote{color:var(--muted);font-style:italic}
+.problems{display:flex;flex-direction:column;gap:14px;counter-reset:p}
+.problem{display:grid;grid-template-columns:2.2rem 1fr;gap:4px 14px;align-items:start}
+.problem::before{counter-increment:p;content:counter(p);font-family:var(--display);font-size:1.4rem;color:var(--bad);font-weight:700;line-height:1.3}
+.problem div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.problem b{font-size:1.02rem}
+.position{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.position div{border-top:3px solid var(--sea);padding-top:10px;display:flex;flex-direction:column;gap:4px}
+.position span{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.weeks{display:flex;flex-direction:column;gap:0}
+.week{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.week:first-child{border-top:0}
+.wk-label{display:flex;flex-direction:column;gap:2px}
+.wk-label .n{font-family:var(--display);font-size:1.25rem;font-weight:700;color:var(--sea)}
+.wk-label .d{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.wk-body{display:flex;flex-direction:column;gap:10px;min-width:0}
+.wk-body .goal{font-weight:600}
+.owner{font-size:.78rem;color:var(--muted);font-weight:500}
+.note{border-left:3px solid var(--sun);padding:6px 0 6px 14px;color:var(--muted);font-size:.95rem}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.kpi b{font-family:var(--display);font-size:1.35rem;font-variant-numeric:tabular-nums}
+.kpi span{font-size:.88rem;color:var(--muted)}
+.sources{font-size:.85rem;color:var(--muted)} .sources ul{gap:3px}
+.small{font-size:.88rem;color:var(--muted)}
+@media (max-width:620px){.week{grid-template-columns:1fr;gap:8px}.wk-label{flex-direction:row;gap:10px;align-items:baseline}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">Γεννάδι, Νότια Ρόδος · Αναφορά 27 Νοεμβρίου 2026</div>
+  <h1>Gennadi Seaside Resort: online εικόνα και πλάνο επανεκκίνησης για το 2027</h1>
+  <p class="lede">Τι βλέπει σήμερα ένας ταξιδιώτης όταν ψάχνει το ξενοδοχείο, γιατί αυτό εμποδίζει τις πωλήσεις, και ένα πλάνο 30 ημερών για να ανοίξουν οι κρατήσεις. Στόχος: λειτουργία ως 4★ adults only με πρωινό (B&amp;B), από 15 Μαΐου ή 1 Ιουνίου 2027.</p>
+  <div class="verdict">
+    <strong>Η εικόνα σε μία πρόταση</strong>
+    <p>Σήμερα το ξενοδοχείο εμφανίζεται <strong>«Προσωρινά κλειστό»</strong> στη Google, με <strong>3,4★ από 387 κριτικές</strong>, πολύ χαμηλότερες βαθμολογίες σε TripAdvisor και Expedia, τρία διαφορετικά ονόματα σε διάσπαρτες καταχωρίσεις και καμία δική του ιστοσελίδα ή social media που να εμφανίζεται στην αναζήτηση. Δεν χρειάζεται να «διορθώσετε» την παλιά εικόνα. Χρειάζεται να <strong>βάλετε από πάνω της μια καινούργια, ελεγχόμενη ιστορία</strong>: νέα διεύθυνση, νέα ιδέα (adults only B&amp;B), νέες φωτογραφίες και ημερομηνία ανοίγματος.</p>
+  </div>
+</header>
+
+<section>
+  <div class="eyebrow">1 · Scorecard</div>
+  <h2>Βαθμολογίες ανά κανάλι</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Κανάλι</th><th>Βαθμός</th><th>Τι δείχνει</th><th>Κατάσταση</th></tr></thead>
+    <tbody>
+      <tr><td>Google (Business Profile)</td><td class="num">3,4 / 5 · 387</td><td>«Προσωρινά κλειστό», χωρίς τιμές («Επικοινωνήστε…»), 968+ φωτογραφίες κυρίως από επισκέπτες</td><td><span class="pill bad">Κρίσιμο</span></td></tr>
+      <tr><td>TripAdvisor</td><td class="num">2,7 / 5 · ~10</td><td>Λίγες κριτικές, συντήρηση, χαλασμένος εξοπλισμός, αδιάφορο προσωπικό</td><td><span class="pill bad">Κρίσιμο</span></td></tr>
+      <tr><td>Expedia / Hotels.com</td><td class="num">2,0 – 5,6 / 10</td><td>Πολλές καταχωρίσεις, με διαφορετικά ονόματα και βαθμούς</td><td><span class="pill bad">Κρίσιμο</span></td></tr>
+      <tr><td>Trip.com</td><td class="num">πολλές εκδόσεις</td><td>Και ως «Zenith Sea Side Hotel». Κριτική πελάτη που βρήκε το ξενοδοχείο κλειστό με προπληρωμένη διαμονή</td><td><span class="pill bad">Κρίσιμο</span></td></tr>
+      <tr><td>Expedia (άλλη καταχώριση)</td><td class="num">–</td><td>«Ampelia Seaside Resort by Estia», all inclusive, 103 δωμάτια</td><td><span class="pill warn">Διπλότυπο</span></td></tr>
+      <tr><td>Booking.com</td><td class="num">δεν βρέθηκε</td><td>Δεν εμφανίστηκε ενεργή σελίδα στην αναζήτηση</td><td><span class="pill warn">Έλεγχος</span></td></tr>
+      <tr><td>Ιστοσελίδα, Instagram, Facebook</td><td class="num">δεν βρέθηκαν</td><td>Η αναζήτηση δεν βγάζει επίσημα κανάλια. Ο ταξιδιώτης ενημερώνεται μόνο από τρίτους</td><td><span class="pill bad">Κρίσιμο</span></td></tr>
+      <tr><td>Discover Greece</td><td class="num">–</td><td>Καταχώριση με το όνομα Gennadi Seaside Resort Rhodes</td><td><span class="pill ok">Αξιοποιήσιμο</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Η Google φαίνεται από το screenshot σου. Τα υπόλοιπα προέρχονται από αποτελέσματα αναζήτησης, γιατί οι σελίδες των TripAdvisor, Expedia, Trip.com και Google Travel δεν άνοιγαν απευθείας από αυτό το περιβάλλον. Πριν από την πρώτη εβδομάδα επιβεβαιώστε τους αριθμούς από τα extranet σας.</p>
+</section>
+
+<section>
+  <div class="eyebrow">2 · Τι λένε οι πελάτες</div>
+  <h2>Θέματα που επαναλαμβάνονται στις κριτικές</h2>
+  <div class="cols">
+    <div class="col bad"><h3>Παράπονα</h3><ul>
+      <li>Ανολοκλήρωτοι εξωτερικοί χώροι, φθαρμένα δωμάτια. <span class="quote">«A really disappointment from day 1»</span></li>
+      <li>Πρόχειρα τελειώματα: χαλασμένα εξαρτήματα, φτηνά πλαστικά κάγκελα στις σκάλες</li>
+      <li>Μπουφές με λίγη ποικιλία, χλιαρό φαγητό, μπαρ με λίγες επιλογές</li>
+      <li>Αδιάφορη εξυπηρέτηση, κακή συντήρηση</li>
+      <li>Κλείσιμο χωρίς ειδοποίηση πελατών και tour operators</li>
+    </ul></div>
+    <div class="col ok"><h3>Θετικά, που κρατάμε</h3><ul>
+      <li>Ήσυχη τοποθεσία μπροστά στη θάλασσα, παραλία με βότσαλο ~100 μ.</li>
+      <li>Μεγάλες πισίνες, που οι πελάτες περιγράφουν ως «stunning»</li>
+      <li>Ευρύχωρα δωμάτια, καθάρισμα δύο φορές τη μέρα</li>
+      <li>10–15 λεπτά με τα πόδια στο χωριό Γεννάδι, με ταβέρνες</li>
+    </ul></div>
+  </div>
+  <p class="note">Τα περισσότερα παράπονα αφορούν το all inclusive (φαγητό, μπαρ, μπουφές) και την παλιά διαχείριση. Το νέο μοντέλο B&amp;B adults only τα αφαιρεί από την εμπειρία, και αυτό είναι το πιο δυνατό σας επιχείρημα στις απαντήσεις και στο marketing.</p>
+</section>
+
+<section>
+  <div class="eyebrow">3 · Διάγνωση</div>
+  <h2>Πέντε πράγματα που εμποδίζουν τις πωλήσεις</h2>
+  <div class="problems">
+    <div class="problem"><div><b>Η Google λέει «Προσωρινά κλειστό»</b><p>Ό,τι κι αν κάνετε αλλού, ο ταξιδιώτης βλέπει πρώτα αυτό, χωρίς τιμές και διαθεσιμότητα. Είναι η πρώτη διόρθωση.</p></div></div>
+    <div class="problem"><div><b>Τρία ονόματα, πολλές καταχωρίσεις</b><p>Zenith Sea Side, Ampelia Seaside Resort by Estia, Gennadi Seaside Resort. Οι κριτικές και οι φωτογραφίες σκορπίζουν, και ο πελάτης δεν ξέρει ποιο είναι το «αληθινό» ξενοδοχείο.</p></div></div>
+    <div class="problem"><div><b>Κανένα δικό σας κανάλι</b><p>Χωρίς ιστοσελίδα με booking engine, Instagram και απαντήσεις της διεύθυνσης, την ιστορία την αφηγούνται μόνο οι δυσαρεστημένοι πελάτες.</p></div></div>
+    <div class="problem"><div><b>Χαμένη εμπιστοσύνη στο B2B</b><p>Οι κριτικές λένε ότι το κλείσιμο έγινε χωρίς ειδοποίηση των tour operators. Πριν υπογράψουν για 2027, θα θέλουν εγγυήσεις.</p></div></div>
+    <div class="problem"><div><b>Δίπλα σας, το Gennadi Grand Resort</b><p>5★, 300 δωμάτια, 9,0 στο Expedia και 9,2 στο Kayak. Κυριαρχεί στην αναζήτηση «Gennadi hotel». Για να μην είστε «το φτηνότερο δίπλα στο Grand», χρειάζεστε διαφορετική πρόταση.</p></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">4 · Νέα θέση στην αγορά</div>
+  <h2>Από all inclusive για οικογένειες σε ήσυχο adults only B&amp;B</h2>
+  <div class="position">
+    <div><span>Ποιος</span><p>Ζευγάρια 28–60 από Ηνωμένο Βασίλειο, Γερμανία, Σκανδιναβία, Πολωνία, Ισραήλ και Ελλάδα, που θέλουν ησυχία και τοπικό φαγητό στο χωριό</p></div>
+    <div><span>Τι</span><p>Adults only (16+), πλούσιο πρωινό με τοπικά προϊόντα, πισίνες χωρίς παιδιά, θάλασσα στα 100 μ.</p></div>
+    <div><span>Γιατί όχι Kiotari</span><p>Το Boutique 5 (~$199–384) και το Mayia (~$494) είναι ακριβά. Το Lindos Imperial Adults (~$115+) είναι all inclusive. Υπάρχει κενό για B&amp;B με λογική τιμή.</p></div>
+    <div><span>Φράση-κλειδί</span><p>«The quiet side of Rhodes, for grown-ups.»</p></div>
+  </div>
+  <p class="note">Σκεφτείτε σοβαρά <strong>νέο όνομα</strong> (π.χ. «Gennadi Seaside, Adults Only»), ώστε να ξεχωρίζει από την παλιά εικόνα και από το Grand. Το Booking και το Expedia σε κάποιες περιπτώσεις δέχονται νέα καταχώριση όταν αλλάζουν ιδιοκτήτης ή διαχείριση και έννοια. Η Google συνήθως κρατά τις κριτικές στην ίδια τοποθεσία. Ρωτήστε κάθε κανάλι με έγγραφα στο χέρι και μη βασίζεστε στο ότι οι παλιές κριτικές θα σβηστούν. Η σήμανση «4★» να ταιριάζει ακριβώς με την επίσημη κατάταξη.</p>
+</section>
+
+<section>
+  <div class="eyebrow">5 · Πλάνο 30 ημερών</div>
+  <h2>Από 1 Δεκεμβρίου 2026 έως 3 Ιανουαρίου 2027</h2>
+  <p>Ο στόχος του μήνα δεν είναι να ανέβει το 3,4 της Google. Αυτό θα γίνει με τις πρώτες 80–150 νέες κριτικές το καλοκαίρι του 2027. Ο στόχος είναι να ελέγχετε κάθε κανάλι, να λέτε παντού την ίδια νέα ιστορία και να έχουν ανοίξει οι early booking πωλήσεις πριν από την περίοδο κρατήσεων Ιανουαρίου–Μαρτίου.</p>
+  <div class="weeks">
+    <div class="week"><div class="wk-label"><span class="n">Εβδομάδα 1</span><span class="d">1–7 Δεκ</span></div><div class="wk-body">
+      <p class="goal">Πάρτε τον έλεγχο</p>
+      <ul>
+        <li>Πρόσβαση ιδιοκτήτη στο Google Business Profile. Αλλάξτε το «Προσωρινά κλειστό» σε <b>ημερομηνία ανοίγματος</b> (15/5 ή 1/6/2027), με τηλέφωνο, email και περιγραφή του νέου concept.</li>
+        <li>Λίστα όλων των καταχωρίσεων (Booking, Expedia/Hotels.com, Trip.com, TripAdvisor, Kayak, wakacje.pl, Sembo, Coral, Discover Greece). Ζητήστε συγχώνευση ή κλείσιμο των διπλότυπων Zenith και Ampelia.</li>
+        <li>Τελική απόφαση για όνομα, ηλικία (16+ ή 18+), ημερομηνία ανοίγματος, τύπους δωματίων και πολιτική ακύρωσης.</li>
+        <li>Επιλογή channel manager και booking engine. Σύνδεση με Google Hotel Ads (free booking links).</li>
+      </ul><span class="owner">Υπεύθυνοι: ιδιοκτησία, revenue manager</span></div></div>
+    <div class="week"><div class="wk-label"><span class="n">Εβδομάδα 2</span><span class="d">8–14 Δεκ</span></div><div class="wk-body">
+      <p class="goal">Νέα εικόνα και περιεχόμενο</p>
+      <ul>
+        <li>Λογότυπο και οδηγός ταυτότητας: χρώματα, γραμματοσειρές, tone of voice.</li>
+        <li>Φωτογράφιση με drone σε ηλιόλουστη μέρα του Δεκέμβρη: θάλασσα, πισίνες, χωριό, ηλιοβασίλεμα. Renders των ανακαινισμένων δωματίων, με τη σημείωση «render» μέχρι να βγουν πραγματικές φωτογραφίες.</li>
+        <li>Απαντήσεις σε <b>κάθε κριτική των τελευταίων 24 μηνών</b> σε Google, TripAdvisor και Expedia. Πρότυπο: ευχαριστούμε, η παλιά διαχείριση έφυγε, νέο concept από Μάιο 2027, γράψτε μας στο …</li>
+        <li>Ανέβασμα 30+ νέων φωτογραφιών στη Google, με καλύτερη φωτογραφία την παραλία και την πισίνα.</li>
+      </ul><span class="owner">Υπεύθυνοι: marketing, φωτογράφος, GM</span></div></div>
+    <div class="week"><div class="wk-label"><span class="n">Εβδομάδα 3</span><span class="d">15–21 Δεκ</span></div><div class="wk-body">
+      <p class="goal">Ιστοσελίδα, τιμές, διανομή</p>
+      <ul>
+        <li>Ιστοσελίδα (EN, DE, EL, PL) με booking engine, φωτογραφίες, χάρτη, FAQ και πολιτική adults only. Συντομότερο landing page αν δεν προλαβαίνετε όλη τη σελίδα.</li>
+        <li>Ενημέρωση όλων των OTA με το ίδιο όνομα, περιγραφή και φωτογραφίες. «Adults only» στα facilities και στον τίτλο.</li>
+        <li>Τιμές: Early Booking −20% έως 31/1, −15% έως 31/3, μη επιστρέψιμη −10%, ελάχιστη διαμονή 3 νύχτες. Η τιμή του direct booking να μην είναι υψηλότερη από των OTA.</li>
+        <li>Επιστολή στους tour operators (Jet2, TUI, easyJet holidays, Coral, Πολωνοί TO) για το νέο concept, με εγγυήσεις λειτουργίας και πρόταση allotment.</li>
+      </ul><span class="owner">Υπεύθυνοι: revenue, sales, web agency</span></div></div>
+    <div class="week"><div class="wk-label"><span class="n">Εβδομάδα 4</span><span class="d">22 Δεκ – 3 Ιαν</span></div><div class="wk-body">
+      <p class="goal">Launch και πρώτες πωλήσεις</p>
+      <ul>
+        <li>Instagram και Facebook με 9–12 posts έτοιμα πριν την ανακοίνωση. Θέματα: η θάλασσα, το πρωινό, το χωριό, «Opening May 2027».</li>
+        <li>Meta και Google Ads για Early Booking, με στόχευση ζευγάρια 28–60 σε UK, DE, PL, DK, SE, NO. Αρχικός προϋπολογισμός €100–150 την ημέρα.</li>
+        <li>Δελτίο τύπου σε ελληνικά και διεθνή travel media. Προσκλήσεις σε 3–5 creators για Μάιο–Ιούνιο.</li>
+        <li>Λίστα νέων κρατήσεων με ετοιμότητα για welcome email και ζήτηση κριτικής μετά την αναχώρηση.</li>
+      </ul><span class="owner">Υπεύθυνοι: marketing, PR</span></div></div>
+  </div>
+  <p class="note">Η Γερμανία και η Σκανδιναβία κλείνουν διακοπές από Ιανουάριο έως Μάρτιο. Το STAMA 2Q26 δίνει για τη Ρόδο μέσο παράθυρο κράτησης 32 ημέρες, όμως για Μάιο–Ιούνιο, όταν οι κρατήσεις γίνονται μέσω tour operators, τα συμβόλαια κλείνουν τώρα. Γι' αυτό η 3η εβδομάδα (B2B) είναι εξίσου σημαντική με το launch.</p>
+</section>
+
+<section>
+  <div class="eyebrow">6 · Μετά τον μήνα</div>
+  <h2>Έως το άνοιγμα και τις πρώτες εβδομάδες</h2>
+  <ul>
+    <li><b>Φεβρουάριος–Απρίλιος:</b> πραγματικές φωτογραφίες ανακαινισμένων δωματίων, αντικατάσταση των renders σε όλα τα κανάλια, ανανέωση καμπανιών.</li>
+    <li><b>Άνοιγμα:</b> πρόγραμμα κριτικών (email ή QR μετά την αναχώρηση, απάντηση σε κάθε κριτική μέσα σε 48 ώρες). Στόχος 4,5+ στις νέες κριτικές.</li>
+    <li><b>Ιούλιος 2027:</b> με 100+ νέες κριτικές σε 4,5, ο μέσος όρος στη Google ανεβαίνει προς το 3,8. Το Booking, αν ξεκινήσει νέα καταχώριση, δείχνει μόνο τη νέα εικόνα.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">7 · KPIs</div>
+  <h2>Τι πρέπει να ισχύει στις 3 Ιανουαρίου</h2>
+  <div class="kpis">
+    <div class="kpi"><b>0</b><span>κανάλια που δείχνουν «κλειστό» αντί για ημερομηνία ανοίγματος</span></div>
+    <div class="kpi"><b>1 όνομα</b><span>παντού, με διπλότυπες καταχωρίσεις σε διαδικασία κλεισίματος</span></div>
+    <div class="kpi"><b>100%</b><span>απαντήσεις σε κριτικές των τελευταίων 24 μηνών</span></div>
+    <div class="kpi"><b>30+</b><span>νέες φωτογραφίες σε Google και σε κάθε OTA</span></div>
+    <div class="kpi"><b>Live</b><span>ιστοσελίδα με booking engine και Google free booking links</span></div>
+    <div class="kpi"><b>2–3</b><span>tour operators σε συζήτηση ή με υπογεγραμμένο allotment</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">8 · Προϋπολογισμός</div>
+  <h2>Ενδεικτικό κόστος του μήνα</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Ενέργεια</th><th>Εύρος</th><th>Σημείωση</th></tr></thead>
+    <tbody>
+      <tr><td>Ταυτότητα και λογότυπο</td><td class="num">€1.500 – 4.000</td><td>Freelancer ή μικρό studio</td></tr>
+      <tr><td>Φωτογράφιση, drone, renders</td><td class="num">€3.000 – 6.000</td><td>Δεύτερη φωτογράφιση την άνοιξη</td></tr>
+      <tr><td>Ιστοσελίδα και booking engine</td><td class="num">€4.000 – 10.000</td><td>Και συνδρομή engine/channel manager</td></tr>
+      <tr><td>Διαφήμιση (Meta, Google)</td><td class="num">€3.000 – 4.500</td><td>Για τις 2 τελευταίες εβδομάδες</td></tr>
+      <tr><td>PR και creators</td><td class="num">€1.000 – 3.000</td><td>Δωρεάν διαμονές την άνοιξη</td></tr>
+      <tr><td><b>Σύνολο</b></td><td class="num">€12.500 – 27.500</td><td>Ενδεικτικές τιμές ελληνικής αγοράς. Επιβεβαιώστε με προσφορές</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="sources">
+  <div class="eyebrow">Πηγές</div>
+  <ul>
+    <li>Google Search, καρτέλα ξενοδοχείου (screenshot χρήστη, 27/11/2026)</li>
+    <li><a href="https://www.tripadvisor.com/Hotel_Review-g1189606-d32875354-Reviews-Gennadi_Seaside_Resort-Gennadi_Rhodes_Dodecanese_South_Aegean.html">TripAdvisor: Gennadi Seaside Resort</a></li>
+    <li><a href="https://www.hotels.com/ho3629893024/gennadi-seaside-resort">Hotels.com</a> · <a href="https://www.expedia.co.uk/Rhodes-Hotels-Gennadi-Seaside-Resort.h113402907.Hotel-Information">Expedia UK</a> · <a href="https://www.hoteles.com/ho3629893024/gennadi-seaside-resort">Hoteles.com</a> · <a href="https://www.travelocity.com/es/Greek-Islands-Hoteles-Gennadi-Seaside-Resort.h113402907.Opiniones-Hotel">Travelocity</a></li>
+    <li><a href="https://www.expedia.com/cn/Rhodes-Hotels-Ampelia-Seaside-Resort.h92408369.Hotel-Information">Expedia: Ampelia Seaside Resort by Estia</a> · <a href="https://uk.trip.com/hotels/rhodes-hotel-detail-21888182/zenith-sea-side-hotel">Trip.com: Zenith Sea Side</a> · <a href="https://www.trip.com/hotels/rhodes-hotel-detail-17503687/gennadi-seaside-resort/">Trip.com</a></li>
+    <li><a href="https://www.discovergreece.com/travel-services/accommodation/gennadi-seaside-resort-rhodes">Discover Greece</a> · <a href="https://www.wakacje.pl/opinie/hotele/gennadi-seaside-resort-h32821.html">wakacje.pl</a> · <a href="https://wanderlog.com/place/details/7219648/gennadi-seaside-resort">Wanderlog</a></li>
+    <li><a href="https://www.kayak.com/Gennadi-Hotels-Gennadi-Grand-Resort.898833.ksp">Kayak: Gennadi Grand Resort</a> · <a href="https://www.orbitz.com/Rhodes-Hotels-Gennadi-Grand-Resort.h22203863.Hotel-Information">Orbitz: Gennadi Grand</a></li>
+    <li><a href="https://www.kayak.com/Kiotari-Hotels-Boutique-5-Hotel-Spa---Adults-Only.429311.ksp">Kayak: Boutique 5 Adults Only</a> · <a href="https://www.rhodesislandhotels.com/en/theme/luxury-accommodations-35/">Rhodes luxury accommodations</a></li>
+    <li><a href="https://www.hvs.com/article/10610-Rhodes-Market-Pulse-2026-From-Scale-to-Value-Creation">HVS: Rhodes Market Pulse 2026</a> · <a href="https://www.ot.gr/wp-content/uploads/2026/06/STAMA-2Q26-with-Logo.pdf">STAMA 2Q26</a></li>
+  </ul>
+</section>
+
+</div>
